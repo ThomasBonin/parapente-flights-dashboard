@@ -1,6 +1,6 @@
 {
-  "name": "Dashboard Parapente",
-  "short_name": "Parapente",
+  "name": "Vols Parapente",
+  "short_name": "Analyse vols",
   "description": "Visualisation de vols parapente depuis exports Suunto",
   "start_url": "./index.html",
   "display": "standalone",
