@@ -8,17 +8,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#0f1923">
   <title>Dashboard Parapente</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <script>
-  const _manifest = {
-    name: "Dashboard Parapente", short_name: "Parapente",
-    start_url: "./", display: "standalone",
-    background_color: "#0f1923", theme_color: "#0f1923",
-    icons: [{ src: "https://cdn.jsdelivr.net/npm/twemoji@14/svg/1fa82.svg", sizes: "any", type: "image/svg+xml" }]
-  };
-  const _ml = document.createElement('link');
-  _ml.rel = 'manifest';
-  _ml.href = URL.createObjectURL(new Blob([JSON.stringify(_manifest)], {type:'application/manifest+json'}));
-  document.currentScript.after(_ml);
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
   </script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css">
